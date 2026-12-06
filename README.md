@@ -2,11 +2,11 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
   <img src="assets/banner-light.png" alt="Asa LeSage">
-</picture>
+</picture>picture>
 
-Production and audio director. I build software with AI agents.
+Hey, I'm Asa. I run production and audio at a church, and I build software with AI agents.
 
-I direct production and audio at a church in Maryville, Tennessee. I don’t have a software-engineering background. I write the spec, review every change, and decide what ships; AI agents write the code. Atlas and Stem Twin come out of that work — one for the venue, one for the mix.
+By day (and most Sundays) I'm the production and audio director at a church in Maryville, Tennessee. I don't have a software-engineering background, so I write the spec, review every change, and decide what ships, and AI agents write the code. Atlas and Stem Twin grew out of that work, one for the venue and one for the mix.
 
 ## Atlas
 
@@ -27,8 +27,28 @@ Stem Twin is a Mac app from LeSage Audio that rebuilds stem prints so they sum b
 
 ## How I build
 
-I work with AI agents, hands-off but on purpose. Every change starts as a written spec. I review the result before it ships. I own the design, the spec, and the decision to ship. It isn’t vibe coding.
+I work with AI agents, hands-off but on purpose. Every change starts as a written spec, and I look at the result myself before it ships. I own the design and the call to ship. It's not vibe coding, just a different set of tools.
 
 ## Contact
 
-Find me on X: [@asalesage](https://x.com/asalesage)
+Say hi on X: [@asalesage](https://x.com/asalesage)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
