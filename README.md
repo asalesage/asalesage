@@ -2,7 +2,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
   <img src="assets/banner-light.png" alt="Asa LeSage">
-</picture>picture>
+</picture>
 
 Hey, I'm Asa. I run production and audio at a church, and I build software with AI agents.
 
