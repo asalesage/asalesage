@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-  <img src="assets/banner-light.png" alt="Asa LeSage">
+  <img src="assets/banner-light.png" alt="Asa LeSage, founder of LeSage Audio">
 </picture>
 
 Hey, I'm Asa. I run production and audio at a church, and I build software with AI agents.
@@ -19,11 +19,11 @@ Atlas is venue control software for church and live-production teams: one web an
 
 ## Stem Twin
 
-Stem Twin is a Mac app from LeSage Audio that rebuilds stem prints so they sum back to the final mix exactly, null-tested to silence, and lets you audition them before you deliver. It’s in private testing now, with a signed and notarized release on the way.
+Stem Twin is a Mac app from LeSage Audio. It rebuilds stem prints so they add back up exactly to the approved mix, and the silence test proves it before you deliver. It’s in private testing now, with a signed and notarized release on the way.
 
-- Audition the rebuilt stems and the residual before you deliver
+- Audition the mix, the rebuilt stems and the leftover before you deliver
 
-![Stem Twin sum check](assets/stemtwin-hero.png)
+![Stem Twin](assets/stemtwin-hero.png)
 
 ## How I build
 
@@ -33,22 +33,6 @@ I work with AI agents, hands-off but on purpose. Every change starts as a writte
 
 Say hi on X: [@asalesage](https://x.com/asalesage)
 
+---
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<sub>LeSage Audio · Made for people who listen closely.</sub>
