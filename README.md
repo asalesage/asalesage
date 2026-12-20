@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-  <img src="assets/banner-light.png" alt="Asa LeSage, founder of LeSage Audio">
+  <img src="assets/banner-light.png" alt="Asa LeSage, making Stem Twin">
 </picture>
 
 Hey, I'm Asa. I run production and audio at a church, and I build software with AI agents.
@@ -35,4 +35,4 @@ Say hi on X: [@asalesage](https://x.com/asalesage)
 
 ---
 
-<sub>LeSage Audio · Made for people who listen closely.</sub>
+<sub>Stem Twin by LeSage Audio</sub>
